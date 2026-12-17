@@ -1,0 +1,28 @@
+{
+	"name": "deckchallenge",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"data:optcg": "node scripts/optcg/fetch.mjs",
+		"verify:optcg": "node scripts/optcg/verify.mjs"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^3.0.11",
+		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"sharp": "^0.35.6",
+		"svelte": "^5.61.1",
+		"svelte-check": "^4.8.1",
+		"typescript": "^5.9.3",
+		"vite": "^8.4.4"
+	},
+	"dependencies": {
+		"modern-screenshot": "^4.7.0"
+	}
+}
